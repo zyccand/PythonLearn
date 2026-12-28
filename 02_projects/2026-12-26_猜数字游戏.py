@@ -22,5 +22,7 @@ while True:
     else:
       print("小了")
     if count >= times:
-         print(f"机会用完了，正确答案是 {secret}。")
-         break
+        print(f"机会用完了，正确答案是 {secret}。")
+        break
+
+    
